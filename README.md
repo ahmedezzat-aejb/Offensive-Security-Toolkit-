@@ -32,11 +32,11 @@ bash
 git clone https://github.com/ahmedezzat-aejb/Offensive-Security-Toolkit-.git
 cd Offensive-Security-Toolkit-
 pip install requests
-يُرجى استخدام الرمز البرمجي بحذر.
+
 Example usage:
 bash
 python3 Web-Security/header_auditor.py https://example.com
-يُرجى استخدام الرمز البرمجي بحذر.
+
 
 ⚠️ Legal Disclaimer
 
